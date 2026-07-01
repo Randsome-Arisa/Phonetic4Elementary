@@ -44,9 +44,6 @@
 
 ![-əʊ-_发音图](../images/029_L10_-əʊ-_发音图.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A two-step mouth diagram for /əʊ/: Step 1 shows a child's relaxed mouth in schwa /ə/ position (completely relaxed, barely open). Step 2 shows lips gradually rounding to /ʊ/ position. An arrow shows the sliding and rounding motion. A snowman (⛄) with "snow /snəʊ/" is beside, along with a boat (🛶) with "boat /bəʊt/". Cute educational cartoon style for kids, winter-themed soft colors.
-
 ### 🎢 双元音 /aʊ/ — "从啊滑到呜"
 
 **怎么发音？**
@@ -66,9 +63,6 @@
 > 这个音很像中文的"嗷"🐺，也像被踩到脚时喊的"哎哟"的"嗷"！
 
 ![-aʊ-_发音图](../images/030_L10_-aʊ-_发音图.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A two-step mouth diagram for /aʊ/: Step 1 shows a child with mouth wide open like /ɑː/. Step 2 shows lips rounding to /ʊ/ position. The mouth change from wide open to rounded is emphasized with a big arrow. A cute cow (🐄) with "cow /kaʊ/" and a house (🏠) with "house /haʊs/" are shown. Cartoon style for kids, bright farm-themed colors.
 
 ---
 
@@ -93,9 +87,6 @@
 | r**oa**d /rəʊd/ 🛣️ 道路 | r**ou**nd /raʊnd/ ⭕ 圆形的 |
 
 ![No_vs_Now](../images/031_L10_No_vs_Now.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A fun split comparison: Left side shows "no /nəʊ/" with a child shaking head gently, mouth relaxed → rounded. Right side shows "now /naʊ/" with a child pointing at a watch urgently, mouth wide open → rounded. Title: "不还是现在？嘴型大小不一样！" Educational cartoon for kids with clear visual contrast.
 
 ---
 

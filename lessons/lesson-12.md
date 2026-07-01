@@ -155,9 +155,6 @@
 
 ![20个元音海报](../images/034_L12_20个元音海报.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A beautifully designed "20 Vowels Poster" (20个元音海报) suitable for an elementary classroom wall. All 20 vowels are organized in a child-friendly chart: 12 monophthongs in the top half arranged by front/central/back positions, each with a cute cartoon mascot (e.g., /iː/ = smiling face, /æ/ = apple, /uː/ = moon). 8 diphthongs in the bottom half shown as little slides with arrows from start to end position. The title reads "20个元音全家福". Bright, colorful, engaging poster design for children, with clear organization and cute illustrations. Elementary school educational poster style.
-
 ---
 
 ## 🎮 趣味挑战：元音抢答游戏 🎮

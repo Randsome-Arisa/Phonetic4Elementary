@@ -43,9 +43,6 @@
 
 ![长哦音_-ɔː-](../images/016_L6_长哦音_-ɔː-.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration of a rooster (大公鸡) crowing at sunrise, with the phonetic symbol "/ɔː/" floating in the air like its crow. A child stands beside imitating the rooster with rounded lips (bigger than /uː/ mouth). Arrows show the mouth shape — rounded but wider than /uː/. The word "horse /hɔːs/" with a small horse icon is shown. Warm sunrise colors, cartoon style for kids, bright and cheerful.
-
 ### 😗 短元音 /ɒ/ — "短哦音"
 
 **怎么发音？**
@@ -58,9 +55,6 @@
 **记忆口诀**：🐶 **小狗汪汪，短促一声"哦"！**
 
 ![短哦音_-ɒ-](../images/017_L6_短哦音_-ɒ-.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration of a friendly dog barking "woof!", with "/ɒ/" floating above. A child beside the dog mimics the short "o" sound with relaxed rounded lips. The word "dog /dɒɡ/" with a dog icon is shown. The mouth is shown more open and relaxed than /ɔː/. Cartoon style matching previous series, warm colors.
 
 ---
 
@@ -83,9 +77,6 @@
 | sh**or**t /ʃɔːt/ 📏 短的 | sh**o**p /ʃɒp/ 🏪 商店 |
 
 ![Horse_vs_Hot](../images/018_L6_Horse_vs_Hot.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A fun split comparison: Left side shows a horse (🐴 马) with "horse /hɔːs/" and clock showing "1 second", the horse is neighing with mouth rounded. Right side shows a thermometer showing hot temperature (🔥 热的) with "hot /hɒt/" and clock showing "0.3 seconds". Title: "马还是热？长短分清！" Bright cartoon style for children.
 
 ---
 

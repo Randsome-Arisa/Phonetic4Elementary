@@ -39,9 +39,6 @@
 
 ![爆破音六兄弟总览](../images/035_L13_爆破音六兄弟总览.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A fun illustration of "爆破音六兄弟" (Six Plosive Brothers) as cute cartoon firecracker characters. Three pairs shown: /p/ (blue, labeled "清辅音 🤫") and /b/ (red, labeled "浊辅音 📢") standing together with balloons between lips; /t/ and /d/ with tongue touching upper teeth area; /k/ and /ɡ/ with tongue touching back palate. Each pair has a firecracker exploding symbol 💥 between them. Title: "爆破音六兄弟 — 气流爆破！" Bright, playful cartoon style for elementary students.
-
 ---
 
 ## 🗣️ 发音讲解
@@ -62,9 +59,6 @@
 发音感觉像中文拼音的 **p**（泼），但更用力，有气流冲出感。
 
 ![-p-_发音图](../images/036_L13_-p-_发音图.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A cute close-up of a child's mouth showing the /p/ sound: lips tightly closed (step 1), then suddenly opening with a puff of air visible as small wind lines (step 2). A birthday candle being blown out is shown beside. The phonetic symbol "/p/" floats above. Label: "清辅音 — 声带不振动 🤫". Simple educational diagram for children, bright colors.
 
 #### 📢 浊辅音 /b/
 
@@ -108,9 +102,6 @@
 和 /t/ 嘴型完全一样，唯一区别：/d/ 声带振动！
 
 ![-t-_-d-_发音图](../images/037_L13_-t-_-d-_发音图.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A side-view cross-section of a child's mouth showing tongue position for /t/ and /d/: tongue tip touching the alveolar ridge (上齿龈, the bump behind upper front teeth). Two panels: left shows /t/ with "🤫 声带不振动" label and a puff of air, right shows /d/ with "📢 声带振动" label and vibration waves at the throat. Cute educational diagram for kids, non-scary anatomical style, bright colors.
 
 ---
 

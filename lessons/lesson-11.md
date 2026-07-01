@@ -49,9 +49,6 @@
 
 ![-ɪə-_发音图](../images/032_L11_-ɪə-_发音图.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A two-step mouth diagram for /ɪə/: Step 1 shows a child's mouth in /ɪ/ position (slightly open, tongue front-high). Step 2 shows mouth relaxing to schwa /ə/ position (completely relaxed). An arrow connects the two showing the relaxing motion. An ear (👂) with "ear /ɪə/" is beside, along with a deer (🦌) with "deer /dɪə/". Cute educational cartoon for kids, soft warm colors.
-
 ### 🎢 双元音 /eə/ — "从唉滑到饿"
 
 **怎么发音？**
@@ -87,9 +84,6 @@
 > 💡 /ʊə/ 是 8 个双元音里**最少见**的一个，很多情况下它被 /ɔː/ 代替了。不用太担心，认识它就行！
 
 ![三个_-ə-_结尾双元音](../images/033_L11_三个_-ə-_结尾双元音.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A set of three cute mini-illustrations showing the three diphthongs ending in /ə/: /ɪə/ shown with an ear and deer (ear👂, deer🦌), /eə/ shown with a teddy bear and chair (bear🧸, chair🪑), /ʊə/ shown with a tourist with a map (tour🏞️). Each shows the two-step mouth movement with arrows. The title: "滑滑梯第三出口：滑向懒音/ə/！" Educational cartoon for elementary students.
 
 ---
 

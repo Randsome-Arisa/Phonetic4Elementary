@@ -51,9 +51,6 @@
 
 ![-f-_发音图](../images/040_L15_-f-_发音图.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A cute close-up of a child's mouth showing the /f/ sound: upper teeth gently touching lower lip (上齿咬下唇). Small wind/friction lines show air flowing through the tiny gap. The phonetic symbol "/f/" floats above. A fox (🦊) with "fox /fɒks/" and a fish (🐟) with "fish /fɪʃ/" are beside. Label: "清辅音 🤫 声带不振动". Simple, bright educational illustration for kids.
-
 #### 📢 浊辅音 /v/
 
 **怎么发音？**
@@ -91,9 +88,6 @@
 
 ![-s-_-z-_发音图](../images/041_L15_-s-_-z-_发音图.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A side-view cross-section showing tongue position for /s/ and /z/: tongue tip very close to the alveolar ridge but NOT touching, leaving a narrow gap. Air flows through the gap creating friction (shown as wavy lines). Left panel shows /s/ with a snake 🐍 and "🤫", right panel shows /z/ with a bee 🐝 and "📢" with throat vibration waves. Educational diagram for children, bright cartoon style.
-
 ### 👅 第三组："咬舌音" — /θ/ 和 /ð/
 
 这两个音是中文里没有的！需要**舌尖轻轻碰牙齿**，所以又叫"咬舌音"。
@@ -110,9 +104,6 @@
 **记忆口诀**：👅🤪 **舌尖伸出来，轻轻吹气"嘶"！**
 
 ![咬舌音_-θ-_-ð-](../images/042_L15_咬舌音_-θ-_-ð-.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A cute front-view illustration of a child's face with tongue tip gently placed between upper and lower teeth (咬舌). The tongue is visible between the teeth with wind/friction lines showing air flowing over it. The phonetic symbol "/θ/" floats above. The phrase "thank you" is written beside with a smiley face. Label: "咬舌音 — 中文里没有哦！". Fun, playful cartoon style for kids, showing the tongue-between-teeth position clearly but not scary.
 
 #### 📢 浊辅音 /ð/
 

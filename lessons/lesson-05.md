@@ -39,9 +39,6 @@
 
 ![长啊音_-ɑː-](../images/013_L5_长啊音_-ɑː-.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration showing a child at a doctor's office with mouth wide open saying "啊~~~", with the phonetic symbol "/ɑː/" floating above. The doctor (friendly cartoon character) is holding a tongue depressor. The mouth is shown wide open with an arrow labeled "嘴巴大张开". A sparkly heart shape is in the background with "heart /hɑːt/" written, connecting to "心". Warm, non-scary medical cartoon style for children, pastel colors.
-
 ### 😐 短元音 /ʌ/ — "短啊音"
 
 **怎么发音？**
@@ -56,9 +53,6 @@
 像一个小朋友被问到不会的问题："啊？" 🤷
 
 ![短啊音_-ʌ-](../images/014_L5_短啊音_-ʌ-.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration of a child with mouth half-open (about half the width of the /ɑː/ illustration), a confused/questioning expression, with "/ʌ/" floating above. The mouth is shown half-open with an arrow showing "嘴巴半张". A friendly duck (鸭子) is beside the child with "duck /dʌk/" written. Cartoon style matching previous illustrations. Bright, warm colors.
 
 ---
 
@@ -81,9 +75,6 @@
 | c**ar** /kɑː/ 🚗 汽车 | c**u**p /kʌp/ ☕ 杯子 |
 
 ![Car_vs_Cup](../images/015_L5_Car_vs_Cup.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A funny split comparison: Left side shows a red sports car (🚗 汽车) with "car /kɑː/" and a clock showing "1 second" with wide-open mouth. Right side shows a cute teacup (☕ 杯子) with "cup /kʌp/" and a clock showing "0.3 seconds" with half-open mouth. Title: "汽车还是杯子？嘴巴大小决定意思！" Bright cartoon style for kids.
 
 ---
 

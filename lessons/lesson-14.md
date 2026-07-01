@@ -41,9 +41,6 @@
 
 ![-k-_-ɡ-_发音图](../images/038_L14_-k-_-ɡ-_发音图.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A side-view cross-section of a child's mouth showing tongue position for /k/ and /ɡ/: the back of the tongue raised to touch the soft palate (软腭, shown as a soft pink area at the back of the roof of the mouth). The tongue position is clearly marked with an arrow. A cute cat (🐱) is beside with "cat /kæt/" written, and a kite (🪁) with "kite /kaɪt/". Educational diagram for children, bright colors, non-scary anatomy style.
-
 #### 📢 浊辅音 /ɡ/
 
 **怎么发音？**
@@ -58,9 +55,6 @@
 和 /k/ 嘴型完全一样，唯一区别：/ɡ/ 声带振动！
 
 ![清浊三组对比](../images/039_L14_清浊三组对比.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> Similar mouth diagram as the /k/ one but with vibration waves shown at the throat area. A cute goose (🪿) is beside with "goose /ɡuːs/" written, and a girl (👧) with "girl /ɡɜːl/". The label "📢 声带振动" is highlighted. Matching style with the /k/ illustration for easy comparison. Educational cartoon for kids.
 
 ---
 
@@ -79,9 +73,6 @@
 | **p**ie /paɪ/ 🥧 派 | **b**ye /baɪ/ 👋 再见 |
 | **t**ie /taɪ/ 👔 领带 | **d**ie /daɪ/ 🎲 骰子 |
 | **c**ap /kæp/ 🧢 帽子 | **g**ap /ɡæp/ 🕳️ 缝隙 |
-
-> 🎨 **配图提示（Image Prompt）**：
-> A fun three-panel comparison of minimal pairs: Panel 1 shows "pie 🥧 vs bye 👋", Panel 2 shows "tie 👔 vs die 🎲", Panel 3 shows "cap 🧢 vs gap 🕳️". Each panel has a child's face with hand on throat — left side shows "🤫 不振动" for the voiceless sound, right side shows "📢 振动" for the voiced sound. Title: "声带振动不一样，意思差很远！" Bright cartoon style for kids.
 
 ---
 

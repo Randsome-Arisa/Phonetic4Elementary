@@ -36,9 +36,6 @@
 
 ![元音家族](../images/003_L2_元音家族.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A cute cartoon showing the "Vowel Family" (元音家族) — 20 vowel characters wearing yellow clothes, divided into two groups: 12 "单元音" (single vowels) standing still like statues with "不动!" labels, and 8 "双元音" (diphthongs) sliding down a playground slide with "滑动~" labels. The scene is set in a colorful playground. Educational illustration for children, kawaii style.
-
 ### 🔵 辅音家族（Consonants）— 28个成员
 
 辅音发音时，**气流在路上会遇到障碍**——舌头挡住、嘴唇闭上、牙齿咬住等等 🚧。
@@ -56,9 +53,6 @@
 | 边音+半元音 | /l/ /w/ /j/ | 气流从两边走 |
 
 ![辅音家族](../images/004_L2_辅音家族.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A cute cartoon showing the "Consonant Family" (辅音家族) — 28 consonant characters wearing blue clothes, divided into 5 subgroups. Each subgroup is illustrated with a fun visual metaphor: "爆破音" as little firecrackers popping, "摩擦音" as wind blowing through a narrow gap, "破擦音" as a trumpet, "鼻音" with air coming out of a nose, and "边音/半元音" with air flowing around the sides. Playful educational illustration for kids.
 
 ---
 
@@ -92,9 +86,6 @@
 
 ![发音器官](../images/005_L2_发音器官.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A side-view cross-section diagram of a child's head showing the speech organs in a cute, simplified cartoon style. Labels point to: nasal cavity (鼻腔), upper lip (上唇), lower lip (下唇), upper teeth (上齿), tongue (舌头 - highlighted as the most important), and vocal cords (声带) shown as two little vibrating lines. Colorful, non-scary anatomical illustration for elementary school kids. Bright pastel colors, educational.
-
 ---
 
 ## 🕐 长元音 vs 短元音
@@ -116,9 +107,6 @@
 | 例子 | /iː/ /uː/ /ɑː/ /ɔː/ /ɜː/ | /ɪ/ /ʊ/ /ʌ/ /ɒ/ /ə/ /e/ /æ/ |
 
 ![长元音_vs_短元音](../images/006_L2_长元音_vs_短元音.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A fun comparison illustration: On the left, a turtle (乌龟) holds a flag labeled "/iː/" with a long stretched speech bubble saying "衣~~~". On the right, a rabbit (兔子) holds a flag labeled "/ɪ/" with a short compact speech bubble saying "衣". The title reads "长元音 vs 短元音". Cartoon style, bright and engaging for children, simple composition with clear visual contrast between long and short.
 
 ### 📏 长度小实验
 
@@ -158,7 +146,7 @@
 /ɪ/   /uː/   /æ/   /ɑː/   /ɒ/   /ɜː/   /e/
 ```
 
-长元音有：________、________、________
+长元音有：\_\_\_\_\_\_\_\_、\_\_\_\_\_\_\_\_、\_\_\_\_\_\_\_\_
 
 ### 练习3：摸声带 ✋
 

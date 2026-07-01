@@ -40,9 +40,6 @@
 
 ![音标英语的拼音](../images/001_L1_音标英语的拼音.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration comparing Chinese pinyin on the left side (showing "mā → 妈") and English phonetic symbols on the right side (showing "/keɪk/ → cake"). A happy 10-year-old Asian student wearing glasses stands in the middle, holding a magic key labeled "音标" that connects both sides. Cartoon style, warm colors, educational illustration for children.
-
 ---
 
 ## 🔤 48个音标全家福
@@ -69,9 +66,6 @@
 | 半元音 | /w/ /j/ |
 
 ![48个音标全家福](../images/002_L1_48个音标全家福.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A colorful "family tree" or "character lineup" showing all 48 phonetic symbols as cute cartoon characters. The 20 vowels (元音) are dressed in warm yellow/orange outfits standing on the left side, and the 28 consonants (辅音) are dressed in cool blue outfits standing on the right side. Each character's body is shaped like its phonetic symbol. The title banner reads "48个音标全家福". Fun, engaging illustration for elementary school children, bright colors, kawaii style.
 
 ---
 

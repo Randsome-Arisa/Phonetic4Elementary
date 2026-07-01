@@ -45,9 +45,6 @@
 
 ![长饿音_-ɜː-](../images/019_L7_长饿音_-ɜː-.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration of a child with a thoughtful expression (hand on chin, thinking pose), with "/ɜː/" floating above like a thought bubble. The mouth is naturally relaxed — not smiling, not rounded, just neutral. A friendly bird (小鸟) is on the child's shoulder with "bird /bɜːd/" written. The child's mouth is shown with neutral position label "嘴唇自然放松". Soft, warm cartoon style for children, gentle colors.
-
 ### 🥱 短元音 /ə/ — "短饿音"（也叫"懒音"）
 
 **怎么发音？**
@@ -62,9 +59,6 @@
 这个音是英语里**最常见的元音**！很多不重读的音节都用它。
 
 ![懒音_-ə-](../images/020_L7_懒音_-ə-.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration of a very relaxed, slightly sleepy-looking child lounging comfortably, with "/ə/" floating above like a small lazy cloud. The child's mouth is completely relaxed, barely open. Around the child are common schwa words: "banana", "about", "panda" with the schwa highlighted in each. The label says "英语里最常见的元音！". Cartoon style, relaxed cozy atmosphere, warm pastel colors for kids.
 
 ---
 
@@ -88,9 +82,6 @@
 | w**or**k /wɜːk/ 💼 工作 | riv**er** /ˈrɪvə/ 🏞️ 河流 |
 
 ![Bird_vs_Banana强音_vs_弱音](../images/021_L7_Bird_vs_Banana强音_vs_弱音.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A fun comparison: On the left, a clear picture of a bird (🐦) with "bird /bɜːd/" — the /ɜː/ is bold and highlighted. On the right, a banana (🍌) with "banana /bəˈnɑːnə/" — the /ə/ is shown tiny and transparent, barely visible, showing it's a weak sound. The title: "一个强，一个弱！" Cartoon style for children, clear visual contrast.
 
 ---
 

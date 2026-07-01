@@ -33,9 +33,6 @@
 
 ![双元音_滑滑梯](../images/026_L9_双元音_滑滑梯.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A cute playground illustration showing a child sliding down a playground slide. The top of the slide is labeled with one vowel symbol (e.g., /e/) and the bottom with another (/ɪ/), and the sliding path shows the combined diphthong /eɪ/. The title reads "双元音 = 滑滑梯音！". Three slides are shown side by side colored differently for the three diphthongs in this lesson: /eɪ/ (yellow), /aɪ/ (pink), /ɔɪ/ (green). Fun, playful cartoon style for elementary school kids.
-
 ---
 
 ## 🗣️ 发音讲解
@@ -58,9 +55,6 @@
 | 连起来 | 滑~ | "诶~~~衣" → /eɪ/ |
 
 ![-eɪ-_发音图](../images/027_L9_-eɪ-_发音图.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A two-step mouth diagram for /eɪ/: Step 1 shows a child's mouth in /e/ position (slightly open, tongue tip touching lower teeth). Step 2 shows sliding to /ɪ/ position (slightly wider). An arrow connects the two showing the sliding motion. A birthday cake (🎂) with "cake /keɪk/" is beside. Cute educational diagram for kids.
 
 ### 🎢 双元音 /aɪ/ — "从啊滑到衣"
 
@@ -95,9 +89,6 @@
 | 连起来 | 滑~ | "哦~~~衣" → /ɔɪ/ |
 
 ![三个_-ɪ-_结尾双元音](../images/028_L9_三个_-ɪ-_结尾双元音.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A comparison of three diphthongs side by side in one illustration: /eɪ/ shown with a cake (蛋糕), /aɪ/ shown with a kite (风筝), /ɔɪ/ shown with a toy (玩具). Each shows the two-step mouth movement with arrows. The title: "三个滑滑梯音，都以 /ɪ/ 为终点！" Bright cartoon style for children, educational poster format.
 
 ---
 

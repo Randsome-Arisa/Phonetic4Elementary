@@ -36,9 +36,6 @@
 
 ![长衣音_-iː-](../images/007_L3_长衣音_-iː-.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration of a smiling child with an exaggerated wide smile, with the phonetic symbol "/iː/" floating above their head. The child's mouth is shown with an arrow pointing to the sides indicating "嘴角向两边拉开". In the background, a friendly sheep (绵羊) is visible with the word "sheep" next to it. Simple, warm cartoon style for elementary school kids. Bright pastel colors.
-
 ### 😐 短元音 /ɪ/ — "短衣音"
 
 **怎么发音？**
@@ -51,9 +48,6 @@
 **记忆口诀**：😐 **嘴巴微张，短说"衣"！**
 
 ![短衣音_-ɪ-](../images/008_L3_短衣音_-ɪ-.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration of a child with a slightly open mouth (less smile than the /iː/ one), with "/ɪ/" floating above. The mouth is shown slightly more open than the /iː/ illustration. A big ship (大船) is visible behind with the word "ship". Cartoon style, matching the previous illustration but clearly showing the difference in mouth opening. Educational for children.
 
 ---
 
@@ -78,9 +72,6 @@
 | f**ee**t /fiːt/ 🦶 脚（复数） | f**i**t /fɪt/ 💪 合适 |
 
 ![Sheep_vs_Ship_对比](../images/009_L3_Sheep_vs_Ship_对比.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A fun split comparison illustration: Left side shows a cute fluffy sheep (🐑) with "sheep /ʃiːp/" written below and a clock showing "1 second". Right side shows a large cargo ship (🚢) with "ship /ʃɪp/" written below and a clock showing "0.3 seconds". The title: "绵羊还是轮船？说错可不行！" Simple cartoon style, bright colors, clear visual contrast.
 
 ---
 

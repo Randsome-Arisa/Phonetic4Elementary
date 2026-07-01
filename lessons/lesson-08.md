@@ -42,9 +42,6 @@
 
 ![短唉音_-e-](../images/022_L8_短唉音_-e-.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration of a child with mouth slightly open (wider than /ɪ/ but not as wide as /æ/), tongue tip touching lower front teeth (shown with a small arrow). "/e/" floats above. The child gestures as if saying "oh well". A cute red hen (母鸡) is beside the child with "hen /hen/" written, and an egg (蛋) with "egg /eɡ/". Cartoon style, warm colors for kids.
-
 ### 😆 短元音 /æ/ — "大嘴短唉音"（又叫"梅花音"）
 
 **怎么发音？**
@@ -59,9 +56,6 @@
 这个音也叫"梅花音"，因为符号 /æ/ 看起来像一朵梅花 🌸！它是 12 个单元音里嘴巴张得**最大**的短元音。
 
 ![梅花音_-æ-](../images/023_L8_梅花音_-æ-.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration of a child with mouth wide open like about to bite a big red apple 🍎, with "/æ/" floating above shaped like a plum blossom (梅花). The mouth is noticeably wider than the /e/ illustration. A cute black cat (黑猫) is beside the child with "cat /kæt/" written, and an apple with "apple /ˈæpl/". The phonetic symbol æ is decorated like a flower. Cartoon style, bright and fun for kids.
 
 ---
 
@@ -87,9 +81,6 @@
 > 想象你妈妈问你："床(bed) 好不好？" → 不好 (bad)！🛏️👎
 
 ![Bed_vs_Bad](../images/024_L8_Bed_vs_Bad.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A funny split comparison: Left side shows a comfortable bed (🛏️) with "bed /bed/" — a child with mouth slightly open. Right side shows a thumbs-down (👎) with "bad /bæd/" — a child with mouth wide open. Title: "床好不好？嘴型不一样，意思差远了！" The visual difference in mouth opening is emphasized. Bright cartoon style.
 
 ---
 
@@ -229,9 +220,6 @@ head /hed/ 🧠  ——  hat /hæt/  🎩
 ```
 
 ![12个单元音全家福](../images/025_L8_12个单元音全家福.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A beautiful "family portrait" of all 12 monophthongs (单元音). The 12 vowel symbols are arranged in a standard IPA vowel quadrilateral/trapezoid shape adapted for kids — front vowels on the left (/iː/, /ɪ/, /e/, /æ/), central vowels in the middle (/ɜː/, /ə/, /ʌ/), back vowels on the right (/uː/, /ʊ/, /ɔː/, /ɒ/, /ɑː/). Each symbol is a cute character with a mouth shaped exactly as it should be pronounced. Long vowels wear turtle (🐢) hats, short vowels wear rabbit (🐰) ears. Bright, colorful, educational poster style for elementary school classroom. Title: "12个单元音全家福".
 
 ---
 

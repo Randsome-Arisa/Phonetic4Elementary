@@ -38,9 +38,6 @@
 
 ![长呜音_-uː-](../images/010_L4_长呜音_-uː-.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration of a child with rounded, forward-puckered lips (like blowing out birthday candles), with the phonetic symbol "/uː/" floating above. The child is blowing at a birthday cake with candles. The mouth shape is clearly shown with arrows indicating "嘴唇收圆向前". A blue moon (月亮) is visible in the background with "moon" written next to it. Warm, playful cartoon style for children, bright pastel colors.
-
 ### 😐 短元音 /ʊ/ — "短呜音"
 
 **怎么发音？**
@@ -53,9 +50,6 @@
 **记忆口诀**：🐶 **嘴巴微微圆，短促一声"呜"！**
 
 ![短呜音_-ʊ-](../images/011_L4_短呜音_-ʊ-.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration of a child with slightly rounded but relaxed lips, with "/ʊ/" floating above. The mouth is shown less puckered than the /uː/ illustration. A friendly wolf (狼) is in the background with "wolf /wʊlf/" written. The illustration contrasts with the /uː/ one — this one is more relaxed, shorter. Cartoon style for kids, matching the /uː/ illustration style.
 
 ---
 
@@ -78,9 +72,6 @@
 | c**oo**l /kuːl/ 😎 酷 | c**oo**k /kʊk/ 🍳 烹饪 |
 
 ![Pool_vs_Pull](../images/012_L4_Pool_vs_Pull.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A fun split comparison: Left side shows a big swimming pool (🏊 游泳池) with "pool /puːl/" and a clock showing "1 second". Right side shows someone pulling a rope (🏋️ 拉) with "pull /pʊl/" and a clock showing "0.3 seconds". Title: "游泳池还是拉绳子？嘴型决定意思！" Cartoon style for children, bright and engaging.
 
 ---
 

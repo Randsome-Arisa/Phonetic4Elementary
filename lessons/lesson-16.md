@@ -51,9 +51,6 @@
 
 ![-ʃ-_-ʒ-_发音图](../images/043_L16_-ʃ-_-ʒ-_发音图.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration showing the /ʃ/ and /ʒ/ mouth position: lips slightly rounded and protruding, tongue curled back toward the roof of the mouth. Left panel shows /ʃ/ with "🤫 嘘~~~" and a child making the "shush" gesture with finger to lips. Right panel shows /ʒ/ with 📢 vibration at throat. A ship (🚢) for "ship /ʃɪp/" and a television (📺) for "television" are shown. Educational cartoon for children.
-
 ### 📝 /ʃ/ 和 /ʒ/ 单词
 
 | 单词 | 音标 | 意思 |
@@ -81,9 +78,6 @@
 
 ![-h-_发音图](../images/044_L16_-h-_发音图.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration of a child in winter clothes breathing warm air onto their hands on a cold day. The phonetic symbol "/h/" floats in the warm breath vapor. A house (🏠) with "house /haʊs/" and a hat (🎩) with "hat /hæt/" are shown. The child's mouth is naturally open. Cozy winter-themed warm colors, educational cartoon style.
-
 ### 📝 /h/ 单词
 
 | 单词 | 音标 | 意思 |
@@ -108,9 +102,6 @@
 ```
 
 ![破擦音_爆破_摩擦](../images/045_L16_破擦音_爆破_摩擦.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A cute visual metaphor: a door that's first completely closed (堵住, like a plosive), then opened just a crack for someone to squeeze through sideways (摩擦, like a fricative). The phonetic symbols /tʃ/ /dʒ/ are shown as combination characters. Title: "破擦音 = 爆破 + 摩擦". Fun educational illustration for kids.
 
 ---
 
@@ -193,9 +184,6 @@
 
 ![鼻音三兄弟](../images/046_L16_鼻音三兄弟.png)
 
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration of "鼻音三兄弟" (Three Nasal Brothers): Three cartoon characters with noses highlighted and air flowing from the nose area. /m/ has closed lips, /n/ has tongue touching upper teeth area, /ŋ/ has tongue back raised. A child is shown touching their nose to feel the vibration. Bright, educational cartoon for kids. Title: "鼻音 — 气流从鼻子出来！👃"
-
 ---
 
 ## 👅 边音 /l/
@@ -242,9 +230,6 @@
 | yellow | /ˈjeləʊ/ | 黄色 🟡 |
 
 ![半元音双胞胎](../images/047_L16_半元音双胞胎.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A cute illustration of "半元音双胞胎" (Semi-vowel Twins): /w/ shown as a boy with rounded puckered lips (like blowing) bouncing quickly into a vowel, /j/ shown as a girl with a quick smile bouncing into a vowel. The concept of "短促滑动" (quick glide) is shown with bouncing ball animations. Bright, playful cartoon for elementary kids.
 
 ---
 
@@ -338,9 +323,6 @@
 ```
 
 ![毕业庆祝图](../images/048_L16_毕业庆祝图.png)
-
-> 🎨 **配图提示（Image Prompt）**：
-> A beautiful "graduation certificate" illustration — all 48 phonetic symbols arranged as cute cartoon characters celebrating with party hats and confetti around a central podium. A proud child character stands on the podium holding a trophy labeled "音标小达人". The title banner reads "48个音标全部学完啦！". Fireworks and streamers in the background. Bright, celebratory cartoon style for elementary school children. Classroom poster quality. Inspiring and joyful scene.
 
 ---
 
